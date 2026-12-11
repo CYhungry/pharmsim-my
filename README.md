@@ -9,6 +9,8 @@ A trilingual (English / Bahasa Melayu / 中文) real-world pharmacy simulation f
 
 Each station is 10 minutes, reading time included. Students type or speak freely, with no question cards. Scripted patients run fully offline; feedback is marked against a rubric with cited references.
 
+**Live:** https://cyhungry.github.io/pharmsim-my/
+
 ## Run it
 - **Offline:** double-click `index.html`. Everything except the optional AI features works with no internet and no account.
 - **Free hosting:** upload this folder to GitHub Pages or Netlify. It is a static site with no build step.
